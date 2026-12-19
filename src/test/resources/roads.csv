@@ -1,0 +1,5 @@
+from,to,distance_m
+RI,HA,55
+HA,CSC,70
+RI,CSC,135
+CSC,SL,100

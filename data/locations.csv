@@ -1,0 +1,87 @@
+id,name,longitude,latitude
+RI,Richards Hall East Exit,-71.0887314,42.3397321
+SL,Snell Library,-71.08826,42.33854
+HA,Hayden Hall,-71.0885712,42.3395146
+CSC,Curry Student Center,-71.0879985,42.33949
+EL,Ell Hall,-71.0880149,42.3398101
+DG,Dodge Hall,-71.0877206,42.3400901
+MU,Mugar Life Sciences Building,-71.0874332,42.3398622
+RB,Robinson Hall,-71.0867287,42.3392938
+HT,Hurtig Hall,-71.08617,42.3397352
+CN,Cullinane Hall,-71.086609,42.340193
+CH,Churchill Hall,-71.0888053,42.3387453
+FR,Forsyth Building,-71.0893246,42.3385076
+SN,Snell Engineering Center,-71.0889364,42.3382166
+DA,Dana Research Center,-71.08952,42.33805
+EC,Egan Research Center,-71.0888596,42.337741
+NI,Nightingale Hall,-71.0900088,42.3381149
+J_RI,Richards Walkway Junction,-71.08854,42.33972
+J_MID,Central Walkway Junction,-71.08848,42.33912
+J_LIB,Library Approach Junction,-71.08840,42.33862
+J_CURRY,Curry Walkway Junction,-71.08788,42.33929
+EXP,EXP Research Center,-71.08800,42.33718
+ISEC,Interdisciplinary Science and Engineering Complex,-71.08703,42.33748
+ST,Stearns Center,-71.0914001,42.3390863
+CU,Cushing Hall,-71.091542,42.341667
+CA,Cahners Hall,-71.0916079,42.3414373
+HF,Hillel-Frager,-71.087652,42.3416555
+MC,Marino Recreation Center,-71.0903085,42.3401168
+WV,West Village F /  G /  H,-71.0922342,42.3375312
+RY,Ryder Hall,-71.090663,42.3366811
+BK,Behrakis Health Sciences Center,-71.0914709,42.337067
+AF,O’Bryant African American Institute,-71.0912372,42.3376446
+ME,Meserve Hall,-71.0909018,42.3376732
+SH,Shillman Hall,-71.090202,42.3375055
+HO,Holmes Hall,-71.0908826,42.3380244
+LA,Lake Hall,-71.0908009,42.3383546
+KA,Kariotis Hall,-71.091,42.3386339
+CG,Cargill Hall,-71.0916846,42.3389628
+KN,Knowles Center,-71.0908662,42.3392942
+DK,Dockser Hall,-71.090492,42.338687
+BN,Barletta Natatorium,-71.0900766,42.3390429
+CB,Cabot Physical Education Center,-71.0892023,42.3393182
+MA,Matthews Arena,-71.0844697,42.3411121
+LC,Latino/a Student Cultural Center,-71.08973,42.33809
+RG,Architecture Studio,-71.0893142,42.337077
+RP,Renaissance Park,-71.0883361,42.3356077
+CP,Alumni Center at Columbus Place,-71.0853362,42.3376443
+SB,Badger and Rosen SquashBusters Center,-71.0861378,42.3380817
+AC,Asian American Center,-71.0903346,42.3433643
+FC,Fenway Center,-71.0877547,42.3419879
+CC,Catholic Center,-71.087524,42.341640
+RO,ROTC Office,-71.088500,42.340740
+BV,101 Belvidere,-71.0833205,42.3456273
+INV,International Village,-71.089035,42.3352609
+YMC,Hastings Hall at the YMCA,-71.087315,42.340746
+177,177 Huntington,-71.0828624,42.3448626
+TF,140 The Fenway,-71.09178,42.34062
+236,236 Huntington,-71.084072,42.343023
+EV,East Village,-71.087,42.34039
+271,271 Huntington,-71.086247,42.342090
+BU,Burstein Hall,-71.09302,42.338297
+DC,Davenport Commons A /  B,-71.08475,42.337994
+KDY,Kennedy Hall,-71.090403,42.34289
+KH,Kerr Hall,-71.091274,42.341885
+LV,Levine Hall and St. Stephen Street Complex,-71.088845,42.341138
+LH,Light Hall,-71.08816,42.341803
+LF,Loftman Hall and 153 Hemenway Street,-71.090868,42.341732
+MH,Melvin Hall,-71.09115,42.342106
+464,Rubenstein Hall,-71.093455,42.338288
+SM,Smith Hall,-71.090593,42.342521
+SP,Speare Hall,-71.089718,42.340732
+SE,Stetson East,-71.090243,42.341421
+SW,Stetson West,-71.090552,42.34102
+WH,White Hall,-71.091276,42.339822
+WI,Willis Hall,-71.091344,42.338185
+CV,10 Coventry Street,-71.085942,42.336944
+142-148,142–148 Hemenway Street,-71.090303,42.341955
+319,319 Huntington Avenue,-71.087907,42.341018
+337,337 Huntington Avenue,-71.088916,42.340685
+407,407 Huntington Avenue,-71.091493,42.339581
+768,768 Columbus Avenue,-71.08619,42.337158
+780,780 Columbus Avenue,-71.086898,42.336841
+CPG,Columbus Parking Garage,-71.086658,42.338165
+BVG,Belvidere Parking Garage,-71.084883,42.343617
+GG,Gainsborough Parking Garage,-71.085749,42.340385
+RPG,Renaissance Park Garage,-71.08839,42.33629
+WPG,West Village Parking Garage,-71.091362,42.336498
