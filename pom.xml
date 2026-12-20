@@ -7,7 +7,7 @@
 
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
-        <gryphon.version>1.16.0</gryphon.version>
+        <gryphon.version>1.17.1</gryphon.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
